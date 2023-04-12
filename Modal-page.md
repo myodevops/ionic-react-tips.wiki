@@ -58,3 +58,10 @@ const ModalExample: React.FC = () => {
 
 export default ModalExample;
 ```
+
+### Explanation
+<p>`import { useState } from 'react';`</p>
+<p>Needed for using the hooks</p>
+
+<p>`const [isOpen, setIsOpen] = useState(false);`</p>
+<p>Definition of the functionality for view or hide the modal page</p>
