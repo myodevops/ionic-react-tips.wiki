@@ -62,6 +62,6 @@ export default ModalExample;
 ### Explanation
 `import { useState } from 'react';`
 Needed for using the hooks
-<p></p>
+
 `const [isOpen, setIsOpen] = useState(false);`
 Definition of the functionality for view or hide the modal page
