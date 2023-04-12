@@ -75,9 +75,8 @@ export default ModalExample;
 `<IonButton onClick={() => setIsOpen(false)}>Cancel</IonButton>`
 <br />IonButton on header for only hidding the modal page
 
-`
-<IonButton onClick={() => {
-  // Do something
-  setIsOpen(false);
-}`
+`<IonButton onClick={() => {`
+<br />`  // Do something`
+<br />`  setIsOpen(false);`
+<br />`}`
 <br />IonButton on header for doing something and for hidding the modal page
