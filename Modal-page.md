@@ -2,9 +2,8 @@
 
 This is the source code of an IonItem component with its own modal page, called by clicking on it.
 
-`import { useState } from 'react';
-import { IonItem, IonModal, IonHeader, IonToolbar, IonButtons, IonButton, IonTitle, IonContent, IonGrid, IonRow, IonCol, IonIcon, IonLabel
-} from '@ionic/react';
+`import { useState } from 'react';`
+`import { IonItem, IonModal, IonHeader, IonToolbar, IonButtons, IonButton, IonTitle, IonContent, IonGrid, IonRow, IonCol, IonIcon, IonLabel } from '@ionic/react';`
 
 const ModalExample: React.FC = () => {
     const [isOpen, setIsOpen] = useState(false);
