@@ -1,4 +1,4 @@
-#### Source example
+### Source example
 This is the source code of an IonItem component with its own modal page, called by clicking on it.
 
 ```tsx
@@ -58,7 +58,7 @@ const ModalExample: React.FC = () => {
 export default ModalExample;
 ```
 
-#### Explanation
+### Explanation
 `import { useState } from 'react';`
 <br />Needed for using the hooks
 
