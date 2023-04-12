@@ -1,5 +1,3 @@
-# Modal page in Ionic React
-
 This is the source code of an IonItem component with its own modal page, called by clicking on it.
 
 ```tsx
