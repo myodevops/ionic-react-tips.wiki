@@ -24,32 +24,32 @@ This is the source code of an IonItem component with its own modal page, called 
 `                                <p>Test</p>`
 `                            </IonLabel>`
 `                        </IonCol>`
-                    </IonRow>
-                </IonGrid>
-            </IonItem>
-            <IonModal isOpen={isOpen}>
-                <IonHeader>
-                    <IonToolbar>
-                        <IonButtons slot="start">
-                            <IonButton onClick={() => setIsOpen(false)}>Cancel</IonButton>
-                        </IonButtons>                        
-                        <IonTitle>Modal</IonTitle>
-                        <IonButtons slot="end">
-                            <IonButton onClick={() => setIsOpen(false)}>OK</IonButton>
-                        </IonButtons>
-                    </IonToolbar>
-                </IonHeader>
-                <IonContent className="ion-padding">
-                    <p>
-                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni illum quidem recusandae ducimus quos
-                        reprehenderit. Veniam, molestias quos, dolorum consequuntur nisi deserunt omnis id illo sit cum qui.
-                        Eaque, dicta.
-                    </p>
-                </IonContent>
-            </IonModal>
-        </>
-    );
-};
+`                    </IonRow>`
+`                </IonGrid>`
+`            </IonItem>`
+`            <IonModal isOpen={isOpen}>`
+`                <IonHeader>`
+`                    <IonToolbar>`
+`                        <IonButtons slot="start">`
+`                            <IonButton onClick={() => setIsOpen(false)}>Cancel</IonButton>`
+`                        </IonButtons>`
+`                        <IonTitle>Modal</IonTitle>`
+`                        <IonButtons slot="end">`
+`                            <IonButton onClick={() => setIsOpen(false)}>OK</IonButton>`
+`                        </IonButtons>`
+`                    </IonToolbar>`
+`                </IonHeader>`
+`                <IonContent className="ion-padding">`
+`                    <p>`
+`                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni illum quidem recusandae ducimus quos`
+`                        reprehenderit. Veniam, molestias quos, dolorum consequuntur nisi deserunt omnis id illo sit cum qui.`
+`                        Eaque, dicta.`
+`                    </p>`
+`                </IonContent>`
+`            </IonModal>`
+`        </>`
+`    );`
+`};`
 
 `export default ModalExample;`
 
