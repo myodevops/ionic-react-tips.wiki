@@ -36,7 +36,11 @@ const ModalExample: React.FC = () => {
                         </IonButtons>
                         <IonTitle>Modal</IonTitle>
                         <IonButtons slot="end">
-                            <IonButton onClick={() => setIsOpen(false)}>OK</IonButton>
+                            <IonButton onClick={() => {
+                                // Do something
+                                setIsOpen(false);
+                            }
+                            }>OK</IonButton>
                         </IonButtons>
                     </IonToolbar>
                 </IonHeader>
