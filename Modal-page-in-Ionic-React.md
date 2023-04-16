@@ -60,22 +60,22 @@ export default ModalExample;
 
 ### Explanation
 `import { useState } from 'react';`
-<br />Needed for using the hooks
+<br />Needed for using the hooks.
 
 `const [isOpen, setIsOpen] = useState(false);`
-<br />Definition of the functionality for view or hide the modal page
+<br />Definition of the functionality for view or hide the modal page.
 
 `<IonItem button detail={true} onClick={() => setIsOpen(true)}>`
-<br />Make the IonItem clickable and the event onClick show the modal page
+<br />Make the IonItem clickable and the event onClick show the modal page.
 
 `<IonModal isOpen={isOpen}>`
-<br />Definition of the modal page and its showing status
+<br />Definition of the modal page and its showing status.
 
 `<IonButton onClick={() => setIsOpen(false)}>Cancel</IonButton>`
-<br />IonButton on header for only hidding the modal page
+<br />IonButton on header for only hidding the modal page.
 
 `<IonButton onClick={() => {`
 <br />`  // Do something`
 <br />`  setIsOpen(false);`
 <br />`}`
-<br />IonButton on header for doing something and for hidding the modal page
+<br />IonButton on header for doing something and for hidding the modal page.
