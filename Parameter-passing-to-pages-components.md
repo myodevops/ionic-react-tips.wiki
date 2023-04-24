@@ -16,6 +16,6 @@ L'elemento `searchParams` diventa un array con tutti i parametri della chiamata 
 ### Using the parameter construct in React
 The parameters are defined in the declaration of the Route like is:
 ```tsx
-<Route exact path="/mypage/:param2/:param2" />
+<Route exact path="/mypage/:param1/:param2" />
 ```
 In the page `mypage` you must declare 
